@@ -1,4 +1,8 @@
-/*Luciene martins pinto */
+/* Projeto: Calculadora de Bhaskara
+Aluna: Luciene Martins Pinto - Bom Jesus PI 2026
+ Comentário: Com ajuda da Inteligência Artificial (Meta AI),
+   consegui entender o versionamento no GitHub e quase não tive dificuldade para criar a calculadora.*/
+
 import javax.swing.*;
 import java.awt.*;
 
